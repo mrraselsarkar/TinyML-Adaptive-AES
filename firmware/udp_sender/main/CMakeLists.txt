@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "aes_reduced.c"
+        "ina219.c"
+        "rl_mask.c"
+        "tflite_policy.cc"
+        "aes_context_key.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_event
+        esp_netif
+        esp_wifi
+        nvs_flash
+        lwip
+        mbedtls
+        esp_timer
+        esp_driver_i2c
+        espressif__esp-tflite-micro
+)

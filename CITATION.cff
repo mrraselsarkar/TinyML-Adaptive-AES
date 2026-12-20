@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If this code helps your work, please cite the paper."
+title: "Safety-Constrained TinyML-Based Adaptive AES for Energy-Aware IoT Systems"
+type: software
+license: MIT
+repository-code: "https://github.com/mrraselsarkar/TinyML-Adaptive-AES"
+authors:
+  - given-names: Shuvro
+    family-names: Bhattacharjee
+    orcid: "https://orcid.org/0009-0005-4023-8114"
+  - given-names: Mosammat Zannatul
+    family-names: Ferduss
+    orcid: "https://orcid.org/0009-0005-6733-0463"
+  - given-names: Md. Khabir Uddin
+    family-names: Ahamed
+    orcid: "https://orcid.org/0000-0002-2379-2253"
+  - given-names: Md.
+    family-names: Ashiqussalehin
+    orcid: "https://orcid.org/0009-0004-7528-5802"
+  - given-names: Md Rasel
+    family-names: Sarkar
+    orcid: "https://orcid.org/0000-0003-0516-8593"
+preferred-citation:
+  type: article
+  title: "Safety-Constrained TinyML-Based Adaptive AES for Energy-Aware IoT Systems"
+  status: submitted
+  year: 2026
+  notes: "Submitted to an Elsevier journal"
+  authors:
+    - given-names: Shuvro
+      family-names: Bhattacharjee
+    - given-names: Mosammat Zannatul
+      family-names: Ferduss
+    - given-names: Md. Khabir Uddin
+      family-names: Ahamed
+    - given-names: Md.
+      family-names: Ashiqussalehin
+    - given-names: Md Rasel
+      family-names: Sarkar
